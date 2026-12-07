@@ -111,7 +111,7 @@ void mode_send_name(void)
 {
     while (1)
     {
-        uart_send_text("MARIIA\r\n");
+        uart_send_text("ALINA\r\n");
         __delay_ms(2000);
     }
 }
